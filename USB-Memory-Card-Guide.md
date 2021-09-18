@@ -9,7 +9,7 @@ Short version: A lot! Namely, a memory card:
 * Saves your high scores for each song
 * Saves your options and modifiers, and applies them whenever you play
 * Lets you play custom songs and step charts
-* Lets you take screenshots of your scores (currently doesn't work in Stepmania 5.3)
+* Lets you take screenshots of your scores
 
 
 ***
@@ -35,7 +35,7 @@ First, let's verify your flash drive is formatted as FAT32 and will work as a me
 Now for the fun part!
 
 1. Before starting a game, plug your flash drive into the USB port on the cabinet.
-   * On Idaho's Simply Spud cabinet, this is a USB hub on the left side of the cabinet.
+   * Some cabinets (like the Idaho cab) have ports next to the menu buttons, other cabinets may have ports in different places.
 2. Wait for the confirmation bloop and the "Ready" text in the bottom corner of the screen, and press start!
 3. Go play! Your profile will be saved after each song under the `StepMania 5.3` folder!
 
@@ -52,18 +52,17 @@ Note that many of the other options in `Editable.ini` (BirthYear, Weight, etc) a
 You can load custom songs onto your flash drive to play in Simply Spud! See [[USB Custom Songs Guide]] for more information on how to do this!
 
 
-### Save Screenshots (currently broken)
+### Save Screenshots
 
 On the results screen, press the red Select button (or press both the menu left and right buttons) to take a screenshot of your score.
 
-Screenshots are saved on your drive under `StepMania 5.x/Screenshots/`. Screenshots not saving on StepMania 5.3-based setups (like the Idaho cab) is a known issue.
+Screenshots are saved on your drive under `StepMania 5.x/Screenshots/`.
 
 
 ***
 
 ## Troubleshooting
 
-* **Heard an error buzz when plugging your drive in?** - Make sure your flash drive is NOT formatted as NTFS! See the "Setup" section above
-* **Screenshots don't save?** - This is a known issue on StepMania 5.3-based setups. I've reported this bug to the developers.
+* **Heard an error buzz when plugging your drive in?** - Very large or NTFS-formatted drives may not work! See the "Setup" section above.
 * **Custom steps (edit files) don't load?** - This is a known issue on the Idaho cab, try loading your steps as a custom song instead.
 * **Custom songs don't load?** - Check out the [[USB Custom Songs Guide]] page for more information!
