@@ -15,7 +15,7 @@ If you haven't used your flash drive on the cabinet before, follow the "Setup" s
 
 ## Usage
 
-1. Custom songs are placed under `StepMania 5.3/Songs/` on your flash drive. Create these folders if they don't already exist.
+1. Custom songs are placed under `Simply Spud/Songs/` (or whatever folder your profile is in) on your flash drive. Create these folders if they don't already exist.
 2. Place any Stepmania-compatible song files inside the Songs folder. **Place individual songs inside the Songs folder - Don't put your songs inside any groups or packs!**
 
 ![Image of a flash drive in a file browser](https://i.imgur.com/1fDZVM9.png)
@@ -32,7 +32,7 @@ If you haven't used your flash drive on the cabinet before, follow the "Setup" s
 Certain songs won't show up on the music wheel:
 
 * Custom songs won't show up until you've created a profile - Created one by playing a round with your memory card plugged in.
-* Song previews currently don't load until you've played a song at least once - Blame long, USB 1.0 loading times from the mid-2000s for this.
+* Song previews currently don't load until you've played a song at least once.
 * Extremely long or large song files aren't shown on the music wheel.
-* Song banners/backgrounds and Lua scripts aren't loaded.
-* Songs inside other folders or packs aren't loaded - Place individual songs in the `Songs` directory!
+* Song banners/backgrounds and Lua scripts aren't loaded from your drive.
+* **Songs inside other folders or packs aren't loaded** - Place individual songs in the `Songs` directory!
