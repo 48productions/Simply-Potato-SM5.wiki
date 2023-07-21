@@ -1,5 +1,5 @@
 ## GrooveStats
-GrooveStats is an optional extension of your USB profile that allows **global rankings** for select song packs.
+GrooveStats is an optional extension of your USB profile that allows **global rankings** for select song packs for dance pad players.
 
 **NOTE: This feature is not yet enabled on the Idaho Simply Spud cab!**
 
@@ -26,7 +26,7 @@ Compete with friends! Your **rival's high scores** will show up next to your per
 
 ---
 ## Score Submission
-**Automatic Submission:** *Not yet implemented*
+**Automatic Submission:** Scores will be automatically submitted to GrooveStats if the cab is online! You MUST have GrooveStats.ini set up for your profile AND IsPadPlayer must be set to 1! Text will appear at the bottom of the results screen to show the status of this.
 
 **Manual Submission:** Cab offline or don't have a USB? Scroll left/right on the results screen until you get the QR code. Scan this code with your phone, and your score will be uploaded!
 
