@@ -27,12 +27,16 @@ If you haven't used your flash drive on the cabinet before, follow the "Setup" s
 
 ***
 
-## Limitations
+## Troubleshooting
 
 Certain songs won't show up on the music wheel:
 
-* Custom songs won't show up until you've created a profile - Created one by playing a round with your memory card plugged in.
-* Song previews currently don't load until you've played a song at least once.
+* Beginner mode doesn't load custom songs - you must choose Pro mode when starting the game.
+* Custom songs won't show up until you've created a profile - Created one by playing a round with your USB plugged in.
 * Extremely long or large song files aren't shown on the music wheel.
-* Song banners/backgrounds and Lua scripts aren't loaded from your drive.
 * **Songs inside other folders or packs aren't loaded** - Place individual songs in the `Songs` directory!
+* If you have a LOT of songs on your drive, it's common for some to not load. The game appears to have a limit to how much time it will spend looking for songs.
+
+Other limitations:
+* Song previews don't play until you play a song at least once.
+* Song banners/backgrounds and Lua scripts aren't loaded from your drive.
