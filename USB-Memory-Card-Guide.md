@@ -61,6 +61,7 @@ Screenshots are saved on your drive under `Simply Spud/Screenshots/`.
 
 ## Troubleshooting
 
-* **Heard an error buzz when plugging your drive in?** - Very large or NTFS/exFAT-formatted drives may not work! See the "Setup" section above.
+* **Heard an error buzz when plugging your drive in?** - Your drive is not formatted as FAT32 (some very large drives may trigger this error as well). See the "Setup" section above to format your drive.
+* **Hear no sound when plugging in your drive?** - The cab cannot see your USB. Check if it works okay on a regular PC. Some cheap drives have partition table issues that can cause this error.
 * **Custom steps (edit files) don't load?** - This is a known issue on the Idaho cab, try loading your steps as a custom song instead.
-* **Custom songs don't load?** - Check out the [[USB Custom Songs Guide]] page for more information!
+* **Custom songs don't load?** - Check out the [[USB Custom Songs Guide]] page for more information.
