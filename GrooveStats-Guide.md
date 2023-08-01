@@ -1,8 +1,6 @@
 ## GrooveStats
 GrooveStats is an optional extension of your USB profile that allows **global rankings** for select song packs for dance pad players.
 
-**NOTE: This feature is not yet enabled on the Idaho Simply Spud cab!**
-
 ---
 ## Setup
 1. Create an account at [https://groovestats.com/](https://groovestats.com/)
