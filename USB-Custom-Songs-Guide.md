@@ -5,24 +5,25 @@ If enabled by your cabinet owner (like on Idaho's Simply Spud cab), you can plug
 
 ## Setup
 
-If you already use your flash drive as a USB Memory Card on the cabinet, you're good to go onto the "Usage" section!
+If you haven't used your flash drive on the cabinet before, **follow the "Setup" section on the [[USB Memory Card Guide]]** to make sure your drive is compatible, first!
 
-If you haven't used your flash drive on the cabinet before, follow the "Setup" section on the [[USB Memory Card Guide]] to make sure your drive is compatible, first!
-
+If you have, move onto "Usage", below.
 
 
 ***
 
 ## Usage
 
-1. Custom songs are placed under `Simply Spud/Songs/` (or whatever folder your profile is in) on your flash drive. Create these folders if they don't already exist.
-2. Place any Stepmania-compatible song files inside the Songs folder. **Place individual songs inside the Songs folder - Don't put your songs inside any groups or packs!**
+1. **Place individual songs inside the `Simply Spud/Songs` folder - Don't put your songs inside any groups or packs!**
 
-![Image of a flash drive in a file browser](https://i.imgur.com/1fDZVM9.png)
+![Image of a flash drive in a file browser](https://i.imgur.com/yWmQyY5.png)
 
-3. Before starting a game, plug your flash drive into the cabinet and start a game.
-4. Custom songs don't load until you have a profile - If you haven't played with a memory card before, play a round to create a profile first.
-5. Songs from your flash drive will show up in a new section on the music wheel under your profile's name (Default: P1/P2). Enjoy!
+*(if you aren't on the Idaho cabinet, the "Simply Spud" folder may be named differently)*
+
+2. Before starting a game, **plug your flash drive into the cabinet** and start a game.
+3. Songs from your flash drive will show up in a **new folder on the music wheel** under your profile's name *(or if your profile doesn't have a name, P1 or P2)*. Enjoy!
+
+(note: if you have never played with your USB drive at all, you may need to play a set before your songs will show up)
 
 
 ***
@@ -32,10 +33,10 @@ If you haven't used your flash drive on the cabinet before, follow the "Setup" s
 Certain songs won't show up on the music wheel:
 
 * Beginner mode doesn't load custom songs - you must choose Pro mode when starting the game.
-* Custom songs won't show up until you've created a profile - Created one by playing a round with your USB plugged in.
+* **Songs inside other folders or packs aren't loaded** - Place individual songs in the `Songs` folder!
 * Extremely long or large song files aren't shown on the music wheel.
-* **Songs inside other folders or packs aren't loaded** - Place individual songs in the `Songs` directory!
-* If you have a LOT of songs on your drive, it's common for some to not load. The game appears to have a limit to how much time it will spend looking for songs.
+* If you have a LOT of songs on your drive, some may not load. The game has a limit for how long it spends looking for songs.
+* If you have never played with a USB drive before, no songs will load until you play at least one round (the game needs to save a profile to your USB).
 
 Other limitations:
 * Song previews don't play until you play a song at least once.
