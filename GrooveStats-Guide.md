@@ -26,11 +26,10 @@ Compete with friends! Your **rival's high scores** will show up next to your per
 ## Score Submission
 **Automatic Submission:** Scores will be automatically submitted to GrooveStats if the cab is online! You MUST have GrooveStats.ini set up for your profile AND IsPadPlayer must be set to 1! Text will appear at the bottom of the results screen to show the status of this.
 
-**Manual Submission:** Cab offline or don't have a USB? Scroll left/right on the results screen until you get the QR code. Scan this code with your phone, and your score will be uploaded!
+**Manual Submission:** Cab offline or don't have a USB? Scroll left/right on the results screen until you get the QR code. Scan this code with your phone to upload your score.
 
 ---
-## Gotchas
-* Score submission only works on GrooveStats-ranked charts - not all song packs are supported!
-  * You can check if a pack is ranked on the GrooveStats website. Online cabs will show ranking status in the high scores list.
+## Notes/Troubleshooting
+* "Auto-Submit disabled by your GrooveStats.ini file" means you need to set `IsPadPlayer=1` in your GrooveStats.ini file.
+* Not all packs are officially "Ranked" - scores will still submit and appear in rankings, but won't appear on the GrooveStats site.
 * Scores won't count if certain mods are enabled (namely ones that affect the chart, like No Holds, No Hands, etc).
-* Scores won't automatically submit if your profile's GrooveStats.ini file does NOT have `IsPadPlayer=1`
